@@ -1,0 +1,406 @@
+/* Smart Chat WP Admin Styles */
+
+.scwp-admin {
+	max-width: 1200px;
+}
+
+.scwp-admin h1 {
+	margin-bottom: 20px;
+}
+
+.scwp-admin .form-table th {
+	width: 200px;
+	padding: 20px 10px 20px 0;
+	vertical-align: top;
+}
+
+.scwp-admin .form-table td {
+	padding: 15px 10px;
+	vertical-align: top;
+}
+
+.scwp-admin .form-table td p {
+	margin: 5px 0 0 0;
+	font-style: italic;
+	color: #666;
+}
+
+.scwp-admin .regular-text {
+	width: 400px;
+}
+
+.scwp-admin .large-text {
+	width: 100%;
+	max-width: 600px;
+}
+
+.scwp-admin .small-text {
+	width: 80px;
+}
+
+.scwp-admin fieldset {
+	border: none;
+	padding: 0;
+	margin: 0;
+}
+
+.scwp-admin fieldset label {
+	display: block;
+	margin-bottom: 8px;
+}
+
+.scwp-admin fieldset input[type="radio"] {
+	margin-right: 8px;
+}
+
+.scwp-admin .scwp-settings-section {
+	margin-bottom: 30px;
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+}
+
+.scwp-admin .scwp-settings-section h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #eee;
+}
+
+.scwp-admin .scwp-settings-section h4 {
+	margin: 20px 0 10px 0;
+	color: #333;
+}
+
+.scwp-test-section {
+	margin-top: 30px;
+	padding: 20px;
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+}
+
+.scwp-test-section h2 {
+	margin-top: 0;
+}
+
+.scwp-test-result {
+	margin-top: 15px;
+	padding: 10px;
+	border-radius: 4px;
+	display: none;
+}
+
+.scwp-test-result.success {
+	background: #d4edda;
+	border: 1px solid #c3e6cb;
+	color: #155724;
+}
+
+.scwp-test-result.error {
+	background: #f8d7da;
+	border: 1px solid #f5c6cb;
+	color: #721c24;
+}
+
+.scwp-test-result.loading {
+	background: #d1ecf1;
+	border: 1px solid #bee5eb;
+	color: #0c5460;
+}
+
+.scwp-credit-packages {
+	margin-top: 15px;
+}
+
+.scwp-credit-package {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 10px;
+	padding: 10px;
+	background: #f8f9fa;
+	border: 1px solid #e9ecef;
+	border-radius: 4px;
+}
+
+.scwp-credit-package input[type="number"] {
+	width: 80px;
+}
+
+.scwp-credit-package input[type="text"] {
+	width: 100px;
+}
+
+.scwp-credit-package .scwp-remove-package {
+	background: #dc3545;
+	color: white;
+	border: none;
+	padding: 5px 10px;
+	border-radius: 3px;
+	cursor: pointer;
+}
+
+.scwp-credit-package .scwp-remove-package:hover {
+	background: #c82333;
+}
+
+.scwp-add-package {
+	background: #28a745;
+	color: white;
+	border: none;
+	padding: 8px 16px;
+	border-radius: 4px;
+	cursor: pointer;
+	margin-top: 10px;
+}
+
+.scwp-add-package:hover {
+	background: #218838;
+}
+
+.scwp-status-indicator {
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	margin-right: 5px;
+}
+
+.scwp-status-indicator.connected {
+	background: #28a745;
+}
+
+.scwp-status-indicator.disconnected {
+	background: #dc3545;
+}
+
+.scwp-status-indicator.testing {
+	background: #ffc107;
+	animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+	0% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.5;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
+.scwp-help-text {
+	font-size: 13px;
+	color: #666;
+	margin-top: 5px;
+}
+
+.scwp-required {
+	color: #dc3545;
+}
+
+.scwp-tabs {
+	border-bottom: 1px solid #ccd0d4;
+	margin-bottom: 20px;
+}
+
+.scwp-tab {
+	display: inline-block;
+	padding: 10px 20px;
+	background: #f1f1f1;
+	border: 1px solid #ccd0d4;
+	border-bottom: none;
+	margin-right: 2px;
+	cursor: pointer;
+	text-decoration: none;
+	color: #333;
+}
+
+.scwp-tab.active {
+	background: #fff;
+	border-bottom: 1px solid #fff;
+	margin-bottom: -1px;
+}
+
+.scwp-tab-content {
+	display: none;
+}
+
+.scwp-tab-content.active {
+	display: block;
+}
+
+.scwp-notice {
+	padding: 12px;
+	margin: 15px 0;
+	border-left: 4px solid #00a0d2;
+	background: #f7f7f7;
+}
+
+.scwp-notice.warning {
+	border-left-color: #ffb900;
+	background: #fff8e5;
+}
+
+.scwp-notice.error {
+	border-left-color: #dc3232;
+	background: #fbeaea;
+}
+
+.scwp-notice.success {
+	border-left-color: #46b450;
+	background: #ecf7ed;
+}
+
+/* Shortcode Builder Styles */
+.scwp-shortcode-builder {
+	margin-top: 30px;
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+}
+
+.scwp-shortcode-builder h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 2px solid #0073aa;
+	color: #0073aa;
+}
+
+.scwp-shortcode-builder .description {
+	font-size: 14px;
+	color: #666;
+	margin-bottom: 20px;
+}
+
+.scwp-shortcode-preview {
+	margin-top: 30px;
+	padding: 20px;
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+}
+
+.scwp-shortcode-preview h3 {
+	margin-top: 0;
+	margin-bottom: 15px;
+	color: #333;
+	font-size: 16px;
+}
+
+.scwp-shortcode-output {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	padding: 15px;
+	background: #fff;
+	border: 2px dashed #0073aa;
+	border-radius: 4px;
+	margin-bottom: 10px;
+}
+
+.scwp-shortcode-output code {
+	flex: 1;
+	font-size: 16px;
+	font-weight: 600;
+	color: #0073aa;
+	background: transparent;
+	padding: 0;
+	font-family: 'Courier New', Courier, monospace;
+}
+
+.scwp-shortcode-output #copy-shortcode {
+	flex-shrink: 0;
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 8px 16px;
+	font-size: 14px;
+	white-space: nowrap;
+}
+
+.scwp-shortcode-output #copy-shortcode .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	line-height: 1;
+}
+
+#copy-success {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	padding: 10px;
+	background: #d4edda;
+	border: 1px solid #c3e6cb;
+	color: #155724;
+	border-radius: 4px;
+	margin-top: 10px;
+	font-weight: 500;
+}
+
+#copy-success .dashicons {
+	width: 20px;
+	height: 20px;
+	font-size: 20px;
+}
+
+.scwp-usage-instructions {
+	margin-top: 20px;
+	padding: 15px;
+	background: #e7f3ff;
+	border-left: 4px solid #0073aa;
+	border-radius: 4px;
+}
+
+.scwp-usage-instructions h3 {
+	margin-top: 0;
+	margin-bottom: 10px;
+	color: #0073aa;
+	font-size: 15px;
+}
+
+.scwp-usage-instructions ol {
+	margin: 10px 0;
+	padding-left: 20px;
+}
+
+.scwp-usage-instructions ol li {
+	margin-bottom: 8px;
+	line-height: 1.6;
+}
+
+.scwp-usage-instructions p {
+	margin: 10px 0 0 0;
+	font-size: 13px;
+}
+
+.scwp-usage-instructions strong {
+	color: #0073aa;
+}
+
+/* Form table overrides for shortcode builder */
+.scwp-shortcode-builder .form-table th {
+	width: 150px;
+	font-weight: 600;
+}
+
+.scwp-shortcode-builder .form-table td {
+	padding: 15px 10px;
+}
+
+.scwp-shortcode-builder .form-table input[type="text"],
+.scwp-shortcode-builder .form-table select {
+	max-width: 300px;
+}
+
+.scwp-shortcode-builder .form-table .description {
+	margin-top: 5px;
+	font-size: 13px;
+	color: #666;
+	font-style: italic;
+}
